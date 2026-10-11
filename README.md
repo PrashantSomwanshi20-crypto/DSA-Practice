@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0075-sort-colors) |
+| [0079-word-search](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0079-word-search) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0121-best-time-to-buy-and-sell-stock) |
 ## Dynamic Programming
 |  |
@@ -71,4 +72,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0074-search-a-2d-matrix) |
+| [0079-word-search](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0079-word-search) |
+## String
+|  |
+| ------- |
+| [0079-word-search](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0079-word-search) |
+## Backtracking
+|  |
+| ------- |
+| [0079-word-search](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0079-word-search) |
+## Depth-First Search
+|  |
+| ------- |
+| [0079-word-search](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0079-word-search) |
 <!---LeetCode Topics End-->
