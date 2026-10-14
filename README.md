@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0031-next-permutation) |
+| [0042-trapping-rain-water](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0054-spiral-matrix) |
 | [0056-merge-intervals](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0056-merge-intervals) |
@@ -26,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0121-best-time-to-buy-and-sell-stock) |
 ## Hash Table
@@ -55,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0031-next-permutation) |
+| [0042-trapping-rain-water](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0075-sort-colors) |
 | [0287-find-the-duplicate-number](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0287-find-the-duplicate-number) |
 ## Sorting
@@ -129,4 +132,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0287-find-the-duplicate-number) |
+## Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0042-trapping-rain-water) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
