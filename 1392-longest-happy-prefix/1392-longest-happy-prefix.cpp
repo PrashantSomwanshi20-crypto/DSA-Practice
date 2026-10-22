@@ -24,8 +24,8 @@ public:
             }
         }
         
-        // The last value in the LPS array gives the length of the longest happy prefix
-        int longest_happy_prefix_length = lps[n - 1];
-        return s.substr(0, longest_happy_prefix_length);
+        // The last element of LPS array holds the length of the longest happy prefix
+        int longest_len = lps[n - 1];
+        return s.substr(0, longest_len);
     }
 };
