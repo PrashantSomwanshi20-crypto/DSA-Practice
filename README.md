@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0049-group-anagrams](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0049-group-anagrams) |
 | [0073-set-matrix-zeroes](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0073-set-matrix-zeroes) |
+| [0076-minimum-window-substring](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0076-minimum-window-substring) |
 | [0242-valid-anagram](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0242-valid-anagram) |
 | [0560-subarray-sum-equals-k](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0567-permutation-in-string) |
@@ -113,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0049-group-anagrams](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0049-group-anagrams) |
+| [0076-minimum-window-substring](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0076-minimum-window-substring) |
 | [0079-word-search](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0079-word-search) |
 | [0125-valid-palindrome](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0242-valid-anagram) |
@@ -135,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0076-minimum-window-substring](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0076-minimum-window-substring) |
 | [0239-sliding-window-maximum](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0239-sliding-window-maximum) |
 | [0567-permutation-in-string](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0567-permutation-in-string) |
 ## Simulation
