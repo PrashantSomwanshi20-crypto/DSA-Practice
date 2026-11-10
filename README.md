@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0075-sort-colors) |
 | [0079-word-search](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0079-word-search) |
 | [0084-largest-rectangle-in-histogram](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0084-largest-rectangle-in-histogram) |
+| [0090-subsets-ii](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0090-subsets-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0238-product-of-array-except-self](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0238-product-of-array-except-self) |
 | [0239-sliding-window-maximum](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0239-sliding-window-maximum) |
@@ -146,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0040-combination-sum-ii](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0040-combination-sum-ii) |
 | [0051-n-queens](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0051-n-queens) |
 | [0079-word-search](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0079-word-search) |
+| [0090-subsets-ii](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0090-subsets-ii) |
 | [0131-palindrome-partitioning](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0131-palindrome-partitioning) |
 ## Depth-First Search
 |  |
@@ -172,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0090-subsets-ii](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0090-subsets-ii) |
 | [0287-find-the-duplicate-number](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0287-find-the-duplicate-number) |
 ## Pigeonhole Principle
 |  |
