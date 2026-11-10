@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0493-reverse-pairs](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0493-reverse-pairs) |
 | [0560-subarray-sum-equals-k](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0560-subarray-sum-equals-k) |
 | [0912-sort-an-array](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0912-sort-an-array) |
+| [2596-check-knight-tour-configuration](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/2596-check-knight-tour-configuration) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -121,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0074-search-a-2d-matrix) |
 | [0079-word-search](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0079-word-search) |
 | [0240-search-a-2d-matrix-ii](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0240-search-a-2d-matrix-ii) |
+| [2596-check-knight-tour-configuration](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/2596-check-knight-tour-configuration) |
 ## String
 |  |
 | ------- |
@@ -149,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0079-word-search](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0079-word-search) |
+| [2596-check-knight-tour-configuration](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/2596-check-knight-tour-configuration) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -165,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0054-spiral-matrix) |
+| [2596-check-knight-tour-configuration](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/2596-check-knight-tour-configuration) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -271,4 +275,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0912-sort-an-array) |
+## Breadth-First Search
+|  |
+| ------- |
+| [2596-check-knight-tour-configuration](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/2596-check-knight-tour-configuration) |
 <!---LeetCode Topics End-->
