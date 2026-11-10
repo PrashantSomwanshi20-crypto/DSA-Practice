@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0287-find-the-duplicate-number) |
 | [0493-reverse-pairs](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0493-reverse-pairs) |
 | [0560-subarray-sum-equals-k](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0560-subarray-sum-equals-k) |
+| [0912-sort-an-array](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0912-sort-an-array) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -66,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0053-maximum-subarray) |
 | [0240-search-a-2d-matrix-ii](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0240-search-a-2d-matrix-ii) |
 | [0493-reverse-pairs](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0493-reverse-pairs) |
+| [0912-sort-an-array](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0912-sort-an-array) |
 ## Two Pointers
 |  |
 | ------- |
@@ -89,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0075-sort-colors) |
 | [0242-valid-anagram](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0242-valid-anagram) |
+| [0912-sort-an-array](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0912-sort-an-array) |
 ## Quicksort
 |  |
 | ------- |
@@ -192,6 +195,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0239-sliding-window-maximum) |
+| [0912-sort-an-array](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0912-sort-an-array) |
 ## Monotonic Queue
 |  |
 | ------- |
@@ -213,6 +217,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0493-reverse-pairs](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0493-reverse-pairs) |
+| [0912-sort-an-array](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0912-sort-an-array) |
 ## Ordered Set
 |  |
 | ------- |
@@ -254,4 +259,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0037-sudoku-solver) |
+## Bucket Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0912-sort-an-array) |
+## Radix Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0912-sort-an-array) |
+## Counting Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0912-sort-an-array) |
 <!---LeetCode Topics End-->
