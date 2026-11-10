@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0031-next-permutation) |
+| [0037-sudoku-solver](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0040-combination-sum-ii) |
 | [0042-trapping-rain-water](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0042-trapping-rain-water) |
@@ -44,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0037-sudoku-solver](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0037-sudoku-solver) |
 | [0049-group-anagrams](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0049-group-anagrams) |
 | [0073-set-matrix-zeroes](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0073-set-matrix-zeroes) |
 | [0076-minimum-window-substring](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0076-minimum-window-substring) |
@@ -110,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0037-sudoku-solver) |
 | [0054-spiral-matrix](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0074-search-a-2d-matrix) |
@@ -133,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0040-combination-sum-ii) |
 | [0051-n-queens](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0051-n-queens) |
@@ -244,5 +248,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Algorithm X
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0037-sudoku-solver) |
 | [0051-n-queens](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0051-n-queens) |
+## Dancing Links
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/PrashantSomwanshi20-crypto/DSA-Practice/tree/master/0037-sudoku-solver) |
 <!---LeetCode Topics End-->
